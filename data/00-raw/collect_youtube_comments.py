@@ -20,7 +20,7 @@ from sqlalchemy import create_engine
 import sqlite3
 
 # ----------------- USER CONFIG -----------------
-API_KEY = "AIzaSyB8St1zGfBLzGpuJDiZnNuwqNdWLpKQaJE"  # <-- replace
+API_KEY = ""  # <-- replace
 QUERIES = ["soy protein", "soy protein isolate", "soy protein vs whey", "is soy protein bad for you", "soy protein myths", "soy testosterone"]
 VIDEOS_PER_QUERY = 100
 MAX_COMMENTS_PER_VIDEO = 500
