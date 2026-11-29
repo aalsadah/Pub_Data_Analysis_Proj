@@ -1,17 +1,21 @@
-This is your group repo for your final project for COGS108.
+# Public Sentiment on Soy and its Effect on Sales
+[Click here to view the full report!](https://github.com/aalsadah/Data-Analysis-Project/blob/master/03-FinalProject.ipynb)
 
-This repository is private, and is only visible to the course instructors and your group mates; it is not visible to anyone else.
+## Authors
+- Ali AlSadah: Methodology, Project administration, Software
+- Allyson Ybarra: Visualization, Writing – review & editing, Background research, Analysis, Exploratory Data Analysis
+- Gillian Wentzel: Project administration, Background research, Analysis, Writing – review & editing, Data curation
+- Han Yuan: Video, Experimental investigation, Analysis
+- Steven Ruiz: Writing – review & editing, Data curation, Experimental investigation, Analysis, Software
 
-Template notebooks for each component are provided. The numbers on the notebook filenames provides the order things are due.  See the syllabus for the due dates in your quarter.
+## Abstract
+Public sentiment and perception of soy has varied greatly over the past few years, which has been shaped by online narratives, culture, and health debates surrounding the topic. This project investigates how Youtube sentiment toward soy products from 2013-2024 relates to online consumer interest. Online interest was measured through Amazon product reviews and the market price of soy, providing multiple proxies for the effect that Youtube users may or may not have on real-world behavior.
 
-You will be graded based solely on the numbered Jupyter notebooks in this repository.  You will recieve your grade and feedback on how to improve via GitHub Issues on this repository. 
+The data used was found by scraping over 3,000 Youtube comments, around 10,000 Amazon product reviews and historical soy prices from 2015-2025. These datapoints were scraped from very large open-source datasets. After extensive cleaning, this project performed feature analysis, sentiment analysis and cross-dataset analysis to further inform the target relationship.
 
-We have created a suggested organization for your repo, including directory structures for storing `./data`, `./results`, and for creating `./modules` that your notebooks can import. 
+Through the sentiment analysis on the Youtube comments, the project identified a large spike of soy-related Youtube comments around 2016-2017, marked by the rise of the "soyboy" meme, which heavily circulated on Youtube at the time. Using reviews and price history of soybeans as proxies for market demand, exploratory data analysis revealed that fluctuations in online sentiment did not always correspond with an increase or decrease of consumer sentiment.
 
-Its worth noting that `./data` is for storing local copies of the data, but by default this repo is configured to **not** allow you to store common datafiles in GitHub.  This is because GitHub has low limits on maximum file and repo size.  So instead you would download your data direct from its original provider or from your personal cloud storage. There are scripts inside some of the notebooks to download data from any URL to `./data`.  If you wish to remove this limitation and store small data files directly in your GitHub you should edit your `.gitignore` file.
+The findings indicate that online conversations on Youtube comments, which are highly driven by internet culture, do not necessarily reflect consumer behavior in the broader market. Overall, the project suggests that digital sentiment around soy is mainly influenced by social factors that do not necessarily related to consumer patterns and thus, Youtube comment behaviors offers an inadequate explanation for real-world market trends.
 
-But this is *your* repo. You are free to manage the repo as you see fit, edit this README, add data files anywhere you want, etc. So long as there are the four numbered Jupyter notebooks in place on the due dates with the required information, the rest is up to you. 
 
-At the final project date there is an option to make your final project visible to others.  If you choose this option your repo will become publicly visible. 
 
-Also, you are encouraged to share this project after the course and to add it to your portfolio. If your repo is public you may fork it. If it is private you may follow [these instructions](https://docs.google.com/document/d/1_PP-vlsyWjNegGGsmeDB5B-ltjYW1Db14q9dx3HM9e4/edit?usp=sharing)
